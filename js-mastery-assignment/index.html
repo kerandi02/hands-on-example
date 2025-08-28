@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JavaScript Mastery Assignment — Functions, Loops & DOM</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <h1>JavaScript Mastery Assignment</h1>
+    <p>Practice variables, conditionals, functions, loops, and DOM manipulation.</p>
+    <nav class="toolbar">
+      <button id="btnToggleTheme" class="btn">🌙 Toggle Theme</button>
+      <button id="btnToggleDetails" class="btn">ℹ️ Toggle Details</button>
+    </nav>
+  </header>
+
+  <section id="details" class="card">
+    <h2>How to Use This Page</h2>
+    <ul>
+      <li>Work through Parts 1–4 in order.</li>
+      <li>Each button triggers JavaScript that updates the page.</li>
+      <li>Open your browser console to see logged outputs (F12 / DevTools).</li>
+    </ul>
+  </section>
+
+  <main class="grid">
+
+         PART 1: BASICS
+         Variables, Data Types, Operators, Conditionals
+         
+    <section class="card" id="part1">
+      <h2> Part 1 — JavaScript Basics</h2>
+      <p class="muted">Capture input, use <code>if/else</code>, and output with <code>console.log</code> or by changing the page.</p>
+
+      <div class="stack">
+        <label for="nameInput">Your name</label>
+        <input id="nameInput" type="text" placeholder="e.g. Brian" />
+      </div>
+
+      <div class="stack">
+        <label for="ageInput">Your age</label>
+        <input id="ageInput" type="number" min="0" placeholder="e.g. 20" />
+      </div>
+
+      <div class="row">
+        <button id="btnGreet" class="btn"> Show Greeting</button>
+      </div>
+
+      <p id="greeting" class="output">Greeting will appear here.</p>
+    </section>
+
+    
+         PART 2: FUNCTIONS
+         Reusable logic blocks
+         
+    <section class="card" id="part2">
+      <h2> Part 2 — Functions</h2>
+      <p class="muted">Reusable functions keep your code DRY (Don't Repeat Yourself).</p>
+
+      <div class="stack">
+        <label for="priceInput">Item price</label>
+        <input id="priceInput" type="number" min="0" step="0.01" placeholder="e.g. 199.99" />
+      </div>
+
+      <div class="stack">
+        <label for="qtyInput">Quantity</label>
+        <input id="qtyInput" type="number" min="0" step="1" placeholder="e.g. 3" />
+      </div>
+
+      <div class="row">
+        <button id="btnTotal" class="btn">🧮 Calculate Total</button>
+      </div>
+
+      <p id="cartTotal" class="output">Total will appear here.</p>
+
+      <div class="stack">
+        <label for="titleInput">Format this title</label>
+        <input id="titleInput" type="text" placeholder="e.g. hello world from javascript" />
+      </div>
+
+      <div class="row">
+        <button id="btnFormat" class="btn">📝 Format Title</button>
+      </div>
+
+      <p id="formattedTitle" class="output">Formatted title will appear here.</p>
+    </section>
+
+    
+         PART 3: LOOPS
+         for / while / forEach
+         
+    <section class="card" id="part3">
+      <h2> Part 3 — Loops</h2>
+      <p class="muted">Practice repetition and iteration with arrays and numbers.</p>
+
+      <div class="stack">
+        <label for="tasksInput">Tasks (comma separated)</label>
+        <input id="tasksInput" type="text" placeholder="e.g. wash dishes, read, code" />
+      </div>
+
+      <div class="row">
+        <button id="btnTasks" class="btn"> Render Tasks (for loop)</button>
+      </div>
+
+      <ul id="taskList" class="list"></ul>
+
+      <div class="stack">
+        <label for="countdownInput">Countdown start</label>
+        <input id="countdownInput" type="number" min="0" step="1" placeholder="e.g. 5" />
+      </div>
+
+      <div class="row">
+        <button id="btnCountdown" class="btn"> Run Countdown (while loop)</button>
+      </div>
+
+      <p id="countdownOutput" class="output">Countdown will appear here.</p>
+
+      <div class="stack">
+        <label for="numbersInput">Numbers for squares (comma separated)</label>
+        <input id="numbersInput" type="text" placeholder="e.g. 1,2,3,4,5" />
+      </div>
+
+      <div class="row">
+        <button id="btnSquares" class="btn"> Make Squares (forEach)</button>
+      </div>
+
+      <ul id="squaresList" class="list"></ul>
+    </section>
+
+    
+         PART 4: DOM MANIPULATION
+         Select, listen, update, create
+         
+    <section class="card" id="part4">
+      <h2> Part 4 — DOM Manipulation</h2>
+      <p class="muted">
+        This page already demonstrates DOM skills: selecting elements, adding event listeners,
+        toggling classes, changing text, and creating elements.
+      </p>
+
+      <div class="stack">
+        <label for="noteInput">Create a note</label>
+        <input id="noteInput" type="text" placeholder="e.g. JavaScript makes pages dynamic!" />
+      </div>
+
+      <div class="row">
+        <button id="btnCreateNote" class="btn">➕ Add Note (createElement)</button>
+      </div>
+
+      <div id="notes" class="notes"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <button id="btnReset" class="btn subtle"> Reset Page</button>
+    <p>Built for learning. Explore the code in <code>script.js</code> — it’s heavily commented by parts.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
